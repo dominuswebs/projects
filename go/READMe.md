@@ -63,6 +63,13 @@ similar to js modules where we can import and export package features
 
         var myVar float64
 
+    variable scope
+
+        function scope
+
+        file scope - outside any function
+
+
 # constants
 
     const [const name] [type - optional] = [value]
@@ -87,4 +94,22 @@ similar to js modules where we can import and export package features
 
 # functions
 
-    
+    func [funtion name](param1 [type1], param [type2]) (return type, return type, ...) {}
+
+    functions in go can return multiple values, we need to assign each value to a new variable
+
+        func myFunc(n int) (int, int, int) {
+            return n * 3, n * 6, n * 9
+        }
+
+        n3, n6, n9 := myFunc(3)
+
+    we can name the return types and just use the return keyword on its own and go will know what to return
+
+        func anotherFunc(n int) (a int, b int) {
+            a = n * 2
+            b = n * 3
+            return
+        }
+
+        go knows to return a and b
