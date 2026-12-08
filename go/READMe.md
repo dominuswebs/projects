@@ -47,3 +47,44 @@ similar to js modules where we can import and export package features
 
         var myInt = 1000 can be cast to float with float64(myInt)
 
+    we can omit the [var] keyword where the type should be inferred by go. We use := intead of =
+
+        myVar := "ABC" 
+
+    We can declare multiple variables on the same line as long as they share the same type ( if we set it)
+
+        var a, b float64 = 1000, 10
+
+    if we dont set the type, so go infers it, we can also declare multiple variables
+
+        var a, b = 1000, "abc" or a,b := 1000, "abc"
+
+    variables can be initialised with no value
+
+        var myVar float64
+
+# constants
+
+    const [const name] [type - optional] = [value]
+
+# strings
+
+    Printing to console
+
+        format strings with fmt.Printf. %v is just the variable value, no formatting. %0.2f formats a float with 2 decimal point values - 1020.23
+
+            fmt.Printf("My String %v and my float %0.2f", vValue, fFloat)
+
+        If we want to use "%" character we need to use %%
+
+    To store as variable
+
+        fmt.Sprintf - so we can use the formatting as above
+
+    Multiline strings
+
+        to allow for multiline strings we need to use ``. It keeps all line breaks in the string and treats all \n as an actual string. 
+
+# functions
+
+    

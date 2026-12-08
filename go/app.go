@@ -3,5 +3,8 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Print("Hello World")
+
+	a, b := 10, "test"
+
+	fmt.Print("Hello World", a, b)
 }
