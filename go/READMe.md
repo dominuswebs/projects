@@ -65,10 +65,20 @@ similar to js modules where we can import and export package features
 
     variable scope
 
+        if branch
+
         function scope
 
         file scope - outside any function
 
+    Using _ as a variable 
+
+        _ can be used as a variable name, Go interprets it as a value that we do not want to use just yet
+
+        the function os.ReadFile returns 2 values - []byte and error. if we only care about the data - []byte we can
+        use _ to receive the error value
+
+        This is useful because Go compiler will throw an error if we do not use a variable - "declared but not used"
 
 # constants
 
@@ -113,3 +123,68 @@ similar to js modules where we can import and export package features
         }
 
         go knows to return a and b
+
+# control structures
+
+    for - the only loop in go
+
+        for i := 0; i < 2; i++ {
+
+        }
+
+        infinite loop 
+
+        for {...}
+
+            use "break" to get out of a loop
+
+            use "continue" to start a new iteration, skipping over any code after continue
+
+        we can also use a condition that yields a boolean to control the loop
+
+        for someCondition {
+            ...
+        }
+
+    switch
+
+        Go automatically exits the switch after executing a matching case, no need for break
+
+        - break explicitly exits the switch (or the innermost for, switch, or select).
+        - fallthrough tells Go to execute the next case, regardless of whether its condition matches.
+
+        example
+
+        switch value {
+        case 1:
+            fmt.Println("One")
+            fallthrough
+        case 2:
+            fmt.Println("Two")
+        case 3:
+            fmt.Println("Three")
+        }
+
+        possible usage for fallthrough
+
+        switch level {
+        case "error":
+            fmt.Println("Logging error")
+            fallthrough
+        case "warning":
+            fmt.Println("Sending notification")
+            fallthrough
+        case "info":
+            fmt.Println("Writing to log")
+        }
+
+        If level is "error", all three operations execute.
+
+        If level is "warning", the last two execute.
+
+        If level is "info", only the last executes.
+
+        Go's fallthrough is quite restrictive:
+        - It only works at the end of a case.
+        - It only executes the immediately following case.
+        - It doesn't evaluate the next case's condition.
