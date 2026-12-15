@@ -197,7 +197,19 @@ similar to js modules where we can import and export package features
 
   ## panic()
 
-       "panic" is a built-in function that immediately stops normal execution when a program encounters an unrecoverable error or a critical runtime bug. Unlike languages that rely heavily on try/catch exceptions (such as JavaScript or PHP), Go uses explicit error return values for expected failures and reserves panic for situations where the program cannot safely continue
+       "panic" is a built-in function that immediately stops normal execution when a program encounters an unrecoverable error or a critical runtime bug. Unlike languages that rely heavily on try/catch exceptions (such as JavaScript or PHP), Go uses explicit error return values for expected failures and reserves panic for situations where the program cannot safely continue.
+
+        Panic sequence:
+
+            1. Halts execution. The current function stops running immediately.
+
+            2. Unwinds the stack. Go walks back up the current goroutine's call stack.
+
+            3. Runs defer statements. Any deferred functions scheduled in the unwinding stack execute in Last-In, First-Out (LIFO) order—allowing you to clean up resources like open files or mutexes.
+
+            4. Crashes the program. If the panic reaches the top of the goroutine without being caught, the program prints the panic value and a stack trace to stderr, then exits with status code 2.
+
+        You can handle (or intercept) a panic using recover() inside a defer statement, though Go treats it as a last-resort recovery rather than normal flow control.
 
 # keywords
 
