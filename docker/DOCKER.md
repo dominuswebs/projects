@@ -476,6 +476,144 @@
 
     Docker Compose file is a declarative replacement for manual terminal commands. Instead of typing out long, error-prone docker run commands every time we start our project, we write the configuration once in a YAML file and launch everything with a single command.
 
+    One docker-compose.yml file can define and manage multiple containers.
+
+    Think of Docker Compose as the orchestrator, not as the container itself.
+
+    For example, when you run:
+
+        docker compose up -d
+    
+    Docker Compose reads your configuration and creates the containers defined under services.
+
+  ## Distinction
+
+    Dockerfile: Defines how to build a single Docker image.
+    Docker Compose (compose.yml): Defines how multiple services (containers) work together.
+
+
+# Development <=> Production
+
+    The main difference is where the application files come from.
+
+    In development, you typically mount your local source code into the container. In production, the application code is already packaged inside the Docker image.
+
+    Let's compare them.
+
+    1. Development
+        
+        Your local machine contains the source code.
+
+        Your Compose file might look like:
+
+            services:
+
+            app:
+                build: ./app
+                volumes:
+                - ./app:/app
+                - sqlite_data:/app/data
+            
+            Here:
+
+                ./app:/app mounts your local application directory into the container.
+
+            Changes you make locally are immediately visible inside the container.
+
+            You can use tools such as Air to automatically rebuild/restart your Go application.
+
+            SQLite data is stored separately in a persistent volume.
+
+            This is convenient for development.
+
+    2. Production
+    
+        Your application has already been compiled and packaged into an image.
+
+        Your Compose file becomes:
+
+            services:
+                app:
+                    image: my-go-app:1.0
+                    volumes:
+                    - sqlite_data:/app/data // assign the volume to the application
+            volumes:
+                sqlite_data:
+    
+            Notice what's missing?
+                - ./app:/app
+    
+    
+        You no longer need that mount because your compiled application is already inside the image.
+
+        The only volume you retain is the SQLite data volume.
+
+    3. Side-by-side comparison
+    
+                        Development                     Production
+
+    Application code    Local directory                 Docker image
+
+    Dockerfile          Used to build                   Not needed on host
+
+    Source mounting     Yes, commonly                   No
+
+    Go compiler         Development/build environment   Not required at runtime
+
+    SQLite volume       Yes                             Yes
+
+    Container           Go application                  Go application
+
+    
+    
+    4. What about Nginx and the frontend?
+    
+        The same principle applies.
+
+        In development, you might have:
+
+            nginx:
+                image: nginx:alpine
+                volumes:
+                    - ./app/public:/var/www/html:ro
+    
+    In production, you have two choices:
+
+    Option A: Package the frontend into a custom Nginx image using COPY.
+
+        FROM nginx:alpine
+
+        COPY public/ /var/www/html/
+        COPY nginx.conf /etc/nginx/nginx.conf
+
+    Option B: Keep the frontend files on the production host and mount them.
+
+        I prefer Option A for a fully self-contained deployment.
+
+    5. The architecture you're aiming for
+    
+        Development
+        
+            Local source code -> Volume mount -> Go container
+
+        Production
+
+            Compiled application -> Docker image -> Go container
+
+    One final distinction: 
+    
+        Volumes aren't exclusively a development feature. They're also used in production for persistent data, uploaded files, certificates and other runtime data.
+
+    The rule of thumb is:
+
+    Application code belongs in the image.
+
+    Persistent application data belongs in volumes.
+
+    Development source code can be mounted for convenience.
+
+    That's the fundamental difference.
+
 
 # Common errors
 
