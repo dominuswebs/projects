@@ -1,6 +1,7 @@
 package main
 
 import (
+	"errors"
 	"fmt"
 	"os"
 	"strconv"
@@ -11,19 +12,38 @@ func writeBalance(balance float64) {
 	os.WriteFile("balance.txt", []byte(balanceText), 0644)
 }
 
-func readBalance() float64 {
+func readBalance() (float64, error) {
 	// _ is assigned the errror value but not used. this stops the compiler from throwing a "variable not used" error
-	data, _ := os.ReadFile("balance.txt")
+	data, err := os.ReadFile("balance.txt")
+
+	if err != nil {
+		return 1000, errors.New("Failed to read file")
+	}
+
 	// convert []byte to string
 	balanceText := string(data)
 	// convert a string to float64
-	balance, _ := strconv.ParseFloat(balanceText, 64)
-	return balance
+	balance, err := strconv.ParseFloat(balanceText, 64)
+
+	if err != nil {
+		return 1000, errors.New("Failed to parse balance")
+	}
+
+	return balance, nil
 }
 
 func main() {
 
-	var accountBalance = readBalance()
+	var accountBalance, err = readBalance()
+
+	if err != nil {
+		fmt.Println("ERROR")
+		fmt.Println(err)
+		fmt.Println("---------------------")
+		// stop execution
+		// return
+		panic("Can't continue, sorry.")
+	}
 
 	fmt.Println("Welcome to Go Bank!")
 

@@ -188,3 +188,21 @@ similar to js modules where we can import and export package features
         - It only works at the end of a case.
         - It only executes the immediately following case.
         - It doesn't evaluate the next case's condition.
+
+
+# Error handling
+
+    Usually errors do not crash the application. For example readFile throws an error is the file does not exist but
+    will not stop the execution. In this case the readFile function will return an empty []byte collection.
+
+  ## panic()
+
+       "panic" is a built-in function that immediately stops normal execution when a program encounters an unrecoverable error or a critical runtime bug. Unlike languages that rely heavily on try/catch exceptions (such as JavaScript or PHP), Go uses explicit error return values for expected failures and reserves panic for situations where the program cannot safely continue
+
+# keywords
+
+  ## nil
+
+    Special value -> absence of a useful value. Equal to "null" in other languages
+
+    nil is only the zero value for six specific reference/pointer types: pointers, slices, maps, channels, functions, and interfaces. Primitive types cannot be nil (for example, an uninitialized int defaults to 0, a string to "", and a bool to false).
