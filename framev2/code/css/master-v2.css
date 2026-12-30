@@ -1,0 +1,765 @@
+/* All screen types */
+
+#container .text span.super {
+    position: relative;
+    top: -0.3em;
+    font-size: 60%;
+    vertical-align: bottom;
+}
+
+#container .text span.top {
+    vertical-align: super;
+    margin-right: 0.2em;
+}
+
+#container .text.energy .energy-unit,
+#container .text.energy-sm .energy-unit {
+    text-transform: initial;
+    font-size: 0.75em;
+    line-height:1;
+}
+
+.group.flex {
+    display: flex;
+}
+
+.group.flex.column {
+    flex-direction: column;
+}
+
+.group.flex.centered {
+    align-items: center;
+}
+
+
+.group.flex > * {
+    position:relative;
+}
+
+.group.grid {
+    width: fit-content;
+    align-items: baseline;
+    display: grid;
+}
+
+.group.grid.centered {
+    justify-content: center;
+}
+
+.group.grid.start {
+    align-content: start;
+}
+
+.group.grid.center {
+    align-content: center;
+}
+
+.group.grid > * {
+    position:relative;
+}
+
+.group.grid.no-wrap > * {
+    white-space: nowrap;
+}
+
+.group.grid.gap-1 {
+    gap:1px;
+}
+
+.group.grid.gap-3 {
+    gap:3px;
+}
+
+.group.grid.gap-5 {
+    gap:5px;
+}
+
+.group.grid.gap-7 {
+    gap:7px;
+}
+
+.group.grid.gap-8 {
+    gap:8px;
+}
+
+.group.grid.gap-10 {
+    gap:10px;
+}
+
+.group.grid.gap-15 {
+    gap:15px;
+}
+
+.group.grid.gap-20 {
+    gap:20px;
+}
+
+.group.grid.cols-2 {
+    grid-template-columns: auto auto;
+}
+
+.group.grid.cols-3 {
+    grid-template-columns: auto auto auto;
+}
+
+.group.grid.cols-4 {
+   grid-template-columns: auto auto auto auto;
+}
+
+.group.grid.cols-4 {
+   grid-template-columns: auto auto auto auto auto;
+}
+
+.group.grid.rows-auto {
+    grid-template-columns: 1fr;
+    grid-auto-rows: auto;
+}
+
+.border-5 {
+    border-radius: 5px;
+}
+
+.border-10 {
+    border-radius: 10px;
+}
+
+.border-15 {
+    border-radius: 15px;
+}
+
+.border-20 {
+    border-radius: 20px;
+}
+
+.border-25 {
+    border-radius: 25px;
+}
+
+#container.portrait .group.list,
+#container.landscape .group.list {
+    display: flex;
+    flex-direction: column;
+}
+
+#container.portrait .group.list > *,
+#container.landscape .group.list > * {
+    position: relative;
+}
+
+.align-end {
+    align-self: end;
+}
+
+/* CORE */
+
+#container.pl3 .text.generic.headline,
+#container.pl4 .text.generic.headline,
+#container.pp5 .text.generic.headline {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 100px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pp5 .text.generic.headline {
+    font-size: 110px;   
+}
+
+#container.pl3 .text.generic.headline.sm,
+#container.pl4 .text.generic.headline.sm {
+    font-size: 50px;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.headline.sm {
+    font-size: 80px;
+}
+
+#container.pp5 .text.generic.headline.xsm {
+    font-size: 50px;
+}
+
+
+#container.pl3 .text.generic.subheadline,
+#container.pl4 .text.generic.subheadline,
+#container.pp5 .text.generic.subheadline {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pl3 .text.generic.name,
+#container.pl4 .text.generic.name,
+#container.pp5 .text.generic.name,
+#container.pl3 .text.price,
+#container.pl4 .text.price,
+#container.pp5 .text.price {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.name.lg,
+#container.pl4 .text.generic.name.lg,
+#container.pp5 .text.generic.name.lg,
+#container.pl3 .text.price.lg,
+#container.pl4 .text.price.lg,
+#container.pp5 .text.price.lg {
+    font-size: 40px;
+}
+
+#container.pl3 .text.generic.name-light,
+#container.pl4 .text.generic.name-light,
+#container.pp5 .text.generic.name-light,
+#container.pl3 .text.energy,
+#container.pl4 .text.energy,
+#container.pp5 .text.energy {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.name-light.lg,
+#container.pl4 .text.generic.name-light.lg,
+#container.pp5 .text.generic.name-light.lg,
+#container.pl3 .text.energy.lg,
+#container.pl4 .text.energy.lg,
+#container.pp5 .text.energy.lg {
+    font-size: 40px;
+}
+
+#container.pl3 .text.generic.name.sm,
+#container.pl4 .text.generic.name.sm,
+#container.pl3 .text.price.sm,
+#container.pl4 .text.price.sm {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 23px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.name.xsm,
+#container.pl4 .text.generic.name.xsm,
+#container.pl3 .text.price.xsm,
+#container.pl4 .text.price.xsm {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.name.sm,
+#container.pp5 .text.price.sm {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.name.xsm,
+#container.pp5 .text.price.xsm {
+    font-size: 15px;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.name-light.sm,
+#container.pl4 .text.generic.name-light.sm,
+#container.pl3 .text.energy.sm,
+#container.pl4 .text.energy.sm {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 23px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.name-light.xsm,
+#container.pl4 .text.generic.name-light.xsm,
+#container.pl3 .text.energy.xsm,
+#container.pl4 .text.energy.xsm {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.name-light.sm,
+#container.pp5 .text.energy.sm {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.name-light.xsm,
+#container.pp5 .text.energy.xsm {
+    font-size: 15px;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.option.sm,
+#container.pl4 .text.generic.option.sm {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 67%;
+}
+
+#container.pp5 .text.generic.option.sm  {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.pl3 .text.generic.listing,
+#container.pl4 .text.generic.listing {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 120%;
+}
+
+#container.pp5 .text.generic.listing {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 120%;
+}
+
+#container.pp5 .text.generic.listing.sm {
+    font-size: 17px;
+}
+
+#container.pp5 .text.generic.listing.lg {
+    font-size: 22px;
+}
+
+#container.pl3 .text.generic.callout,
+#container.pl4 .text.generic.callout {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 19px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 26px;
+    width: 160px;
+    text-align: center;
+}
+
+#container.pp5 .text.generic.callout {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 19px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 26px;
+    width: 179px;
+    text-align: center;
+}
+
+#container.pl3 .text.price.badge,
+#container.pl4 .text.price.badge  {
+    font-family: var(--variable-font-kf-heavy-italic);
+    display: flex;
+    line-height: unset;
+    justify-content: center;
+    width: 160px;
+}
+
+#container.pp5 .text.price.badge  {
+    font-family: var(--variable-font-kf-heavy-italic);
+    display: flex;
+    line-height: unset;
+    justify-content: center;
+    width: 179px;
+}
+
+#container.pl3 .text.price.badge .dollars,
+#container.pl4 .text.price.badge .dollars,
+#container.pp5 .text.price.badge .dollars {
+    font-size: 85px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pl3 .text.price.badge .cents,
+#container.pl4 .text.price.badge .cents,
+#container.pp5 .text.price.badge .cents {
+    font-size: 45px;
+    margin-top: 10px;
+    font-weight: 500;
+    line-height: 100%;
+    margin-left: 2px;
+}
+
+#container.pl3 .text.price.callout,
+#container.pl4 .text.price.callout,
+#container.pp5 .text.price.callout {
+    font-size: 85px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pl3 .text.price.callout .cents,
+#container.pl4 .text.price.callout .cents,
+#container.pp5 .text.price.callout .cents {
+    font-size: 45px;
+    vertical-align: super;
+}
+
+#container.pl3 .text.price.callout.sm,
+#container.pl4 .text.price.callouts.sm,
+#container.pp5 .text.price.callout.sm {
+    font-size: 50px;
+}
+
+#container.pl3 .text.price.callout.sm .cents,
+#container.pl4 .text.price.callouts.sm .cents,
+#container.pp5 .text.price.callout.sm .cents {
+    font-size: 25px;
+}
+
+#container.pl3 .text.generic.legal,
+#container.pl4 .text.generic.legal,
+#container.pp5 .text.generic.legal  {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+}
+
+/* DTM */
+
+#container.dtm .text.generic.headline {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 70px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.dtm .text.generic.headline.sm {
+    font-size: 45px;
+}
+
+#container.dtm .text.generic.subheadline {
+    font-family: var(--variable-font-kf-heavy-italic);
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.dtm .text.generic.name,
+#container.dtm .text.price {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.dtm .text.generic.name-light,
+#container.dtm .text.energy {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+
+#container.dtm .text.generic.name.sm,
+#container.dtm .text.price.sm {
+    font-size: 24px;
+}
+
+
+#container.dtm .text.generic.name-light.sm,
+#container.dtm .text.energy.sm {
+    font-size: 24px;
+}
+
+#container.dtm .text.generic.name.xsm,
+#container.dtm .text.price.xsm {
+    font-size: 15px;
+}
+
+
+#container.dtm .text.generic.name-light.xsm,
+#container.dtm .text.energy.xsm {
+    font-size: 15px;
+}
+
+#container.dtm .text.generic.legal {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+}
+
+#container.dtm .text.generic.legal.lg {
+    font-size: 20px;
+    letter-spacing: 0.2px;
+}
+
+#container.dtm .text.generic.legal.light {
+    font-family: var(--variable-font-kf-light);
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 120%;
+    letter-spacing: 0;
+}
+
+#container.dtm .text.generic.legal.light.xsm {
+    font-size: 9px;
+}
+
+#container.dtm .text.generic.option.sm  {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.dtm .text.generic.listing {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 16.5px;
+    font-weight: 400;
+    line-height: 120%;
+}
+
+#container.dtm .text.generic.listing.sm {
+    font-size: 13px;    
+}
+
+#container.dtm .text.generic.listing.xsm {
+    font-size: 10px;    
+}
+
+#container.dtm .text.generic.callout {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 16px;
+    width: 120px;
+    text-align: center;
+}
+
+#container.dtm .text.price.badge  {
+    font-family: var(--variable-font-kf-heavy-italic);
+    display: flex;
+    line-height: unset;
+    justify-content: center;
+    width: 120px;
+}
+
+#container.dtm .text.price.badge .dollars {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.dtm .text.price.badge.lg .dollars {
+    font-size: 56px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.dtm .text.price.badge.lg .cents {
+    font-size: 30px;
+    margin-top: 5px;
+    line-height: 100%;
+    margin-left: 2px;
+}
+
+/* LTO */
+
+#container.pl3.lto .text.generic.name,
+#container.pl4.lto .text.generic.name,
+#container.pl3.lto .text.price,
+#container.pl4.lto .text.price {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pl3.lto .text.generic.name.sm,
+#container.pl4.lto .text.generic.name.sm,
+#container.pl3.lto .text.price.sm,
+#container.pl4.lto .text.price.sm {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 23px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pl3.lto .text.generic.name.xsm,
+#container.pl4.lto .text.generic.name.xsm,
+#container.pl3.lto .text.price.xsm,
+#container.pl4.lto .text.price.xsm {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pl3.lto .text.generic.name-light,
+#container.pl4.lto .text.generic.name-light,
+#container.pl3.lto .text.energy,
+#container.pl4.lto .text.energy {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 100%;
+}
+
+#container.pl3.lto .text.energy.sm,
+#container.pl4.lto .text.energy.sm {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 23px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 100%;
+}
+
+#container.pl3.lto .text.generic.listing,
+#container.pl4.lto .text.generic.listing {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.pp5.lto .text.generic.name,
+#container.pp5.lto .text.price {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 52px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pp5.lto .text.generic.name.sm,
+#container.pp5.lto .text.sm {
+    font-size: 42px;
+}
+
+#container.pp5.lto .text.generic.name.xsm,
+#container.pp5.lto .text.xsm {
+    font-size: 38px;
+}
+
+#container.pp5.lto .text.generic.name-light,
+#container.pp5.lto .text.energy {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 52px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pp5.lto .text.generic.name-light.sm,
+#container.pp5.lto .text.energy.sm {
+    font-size: 42px;
+
+}
+
+#container.pp5.lto .text.generic.name-light.xsm,
+#container.pp5.lto .text.energy.xsm {
+    font-size: 38px;
+
+}
+
+#container.pp5.lto .text.generic.listing {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.pp5.lto .text.generic.listing.sm {
+    font-size: 21px;
+}
+
+#container.pp5.lto .text.generic.listing.xsm {
+    font-size: 19px;
+}
+
+#container.pp5.lto .text.generic.option {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 90%;
+}
+
+#container.dtm.lto .text.generic.name,
+#container.dtm.lto .text.price {
+    font-family: var(--variable-font-kf-heavy-italic);
+    font-size: 27.5px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.dtm.lto .text.generic.name.lg,
+#container.dtm.lto .text.price.lg {
+    font-size: 30px;
+}
+
+#container.dtm.lto .text.generic.name.sm,
+#container.dtm.lto .text.price.sm {
+    font-size: 22px;
+}
+
+#container.dtm.lto .text.generic.name-light,
+#container.dtm.lto .text.energy {
+    font-family: var(--variable-font-kf-light-italic);
+    font-size: 27.5px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 100%;
+}
+
+#container.dtm.lto .text.generic.name-light.lg,
+#container.dtm.lto .text.energy.lg {
+    font-size: 30px;
+}
+
+#container.dtm.lto .text.generic.name-light.sm,
+#container.dtm.lto .text.energy.sm {
+    font-size: 22px;
+}
+
+#container.dtm.lto .text.generic.listing,
+#container.dtm.lto .text.generic.listing {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.dtm.lto .text.generic.option {
+    font-family: var(--variable-font-kf-regular);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 100%;
+}

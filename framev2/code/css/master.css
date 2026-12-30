@@ -1,0 +1,1758 @@
+.headline {
+	z-index: 100;
+	position: absolute;
+	font-size: 90px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: normal;
+	text-transform: uppercase;
+	font-family: var(--variable-font-black);
+}
+
+.headline.lto {
+	font-size: 80px;
+	line-height: 60px;
+}
+
+.headline.secondary {
+	font-size: 45px;
+}
+
+.sub-headline {
+	z-index: 100;
+	position: absolute;
+	font-size: 36px;
+	font-style: normal;
+	font-weight: 500;
+	line-height: 50px;
+	text-transform: uppercase;
+	font-family: var(--variable-font-black);
+}
+
+.title {
+	z-index: 100;
+	position: absolute;
+	font-size: 32px;
+	font-style: normal;
+	font-weight: 500;
+	text-transform: uppercase;
+	font-family: var(--variable-font-black);
+}
+
+.text {
+	position: absolute;
+	z-index: 50;
+}
+
+.text.terms {
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 350;
+	line-height: 15px;
+	font-family: var(--variable-font-condensed-regular);
+	text-align: justify;
+}
+
+.text.name {
+	font-size: 36px;
+	font-weight: 800;
+	line-height: 30px;
+	letter-spacing: 0.72px;
+	font-family: var(--variable-font-condensed-extraBold);
+	text-transform: uppercase;
+}
+
+.text.price {
+	font-size: 39px;
+	line-height: 35px;
+	font-weight: 700;
+}
+
+.text.price.lto {
+	font-size: 42px;
+}
+
+.text.price.price-badge {
+	color: white;
+	font-weight: 500;
+	line-height: 32px;
+	display: flex;
+	justify-content: center;
+}
+
+.text.price.price-badge .dollars {
+	font-size: 100px;
+	position: relative;
+	z-index: 100;
+}
+
+.text.price.price-badge .cents {
+	font-size: 48px;
+	position: relative;
+	z-index: 100;
+}
+
+.text.energy {
+	font-size: 39px;
+	line-height: 35px;
+	font-weight: 300;
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+.text.energy.lto {
+	font-size: 42px;
+}
+
+.text.energy .energy-unit {
+	font-size: 0.6em;
+	margin-left: 1px;
+	text-transform: initial;
+    line-height:1;
+}
+
+.text.small-kjs .energy-unit {
+	font-size: 0.6em;
+    line-height:1;
+}
+
+.add-on-product {
+	position: absolute;
+	z-index: 110;
+	font-style: normal;
+	font-size: 27px;
+	font-weight: 700;
+	line-height: 25px;
+}
+
+.add-on-product .add-on-name {
+	font-size: 22px;
+	font-weight: 800;
+	line-height: 22px;
+	text-transform: uppercase;
+	font-family: var(--variable-font-condensed-extraBold);
+}
+
+.add-on-product .add-on-price {
+	display: flex;
+	align-items: baseline;
+}
+
+.add-on-product .add-on-price .plus-sign {
+	margin-right: 5px;
+}
+
+.add-on-product .add-on-price .small-text {
+	font-size: 20px;
+	text-transform: lowercase;
+	margin-left: 5px;
+}
+
+.add-on-product .add-on-energy {
+	font-family: var(--variable-font-condensed-extraLight);
+	font-weight: 300;
+}
+
+.add-on-product .add-on-energy .energy-unit {
+	font-size: 0.7em;
+    line-height:1;
+}
+
+.a-la-carte {
+	position: absolute;
+	text-transform: uppercase;
+	font-style: normal;
+}
+
+.a-la-carte .name {
+	font-size: 22px;
+	font-weight: 800;
+	line-height: 19px;
+	letter-spacing: 0.44px;
+	font-family: var(--variable-font-condensed-extraBold);
+	margin-bottom: -3px;
+}
+
+.a-la-carte .pricing {
+	font-size: 32px;
+	line-height: 32px;
+}
+
+.a-la-carte .pricing .price {
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.a-la-carte .pricing .energy {
+	font-weight: 300;
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+.a-la-carte .pricing .energy .energy-unit {
+	font-size: 0.6em;
+	margin-left: 1px;
+	text-transform: initial;
+    line-height:1;
+}
+
+.box-product {
+	z-index: 100;
+	position: absolute;
+	font-style: normal;
+}
+
+.box-product.lto .box-name {
+	font-size: 30px;
+	line-height: 27px;
+}
+
+.box-product.lto .product-name,
+.box-product.lto .side-name {
+	line-height: 24px;
+}
+
+.box-product.lto.condensed .product-name,
+.box-product.lto.condensed .side-name {
+	line-height: 21px;
+	font-size: 19px;
+	letter-spacing: 0.1px;
+}
+
+.box-product .box-name {
+	font-family: var(--variable-font-condensed-extraBold);
+	font-size: 36px;
+	font-weight: 800;
+	line-height: 30px;
+	letter-spacing: 0.36px;
+	text-transform: uppercase;
+	margin-bottom: 3px;
+}
+
+.box-product .pricing {
+	font-size: 39px;
+	line-height: 39px;
+	font-weight: 700;
+	letter-spacing: 0.39px;
+}
+
+.box-product .pricing .price {
+	white-space: nowrap;
+}
+
+.box-product .pricing .energy {
+	font-weight: 300;
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+.box-product .pricing .energy .energy-unit {
+	font-size: 0.6em;
+	text-transform: initial;
+    line-height:1;
+}
+
+.box-product .product-name {
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 25px;
+	letter-spacing: 0.22px;
+}
+
+.box-product .side-name {
+	font-family: var(--variable-font-condensed-regular);
+	font-size: 22px;
+	font-weight: 400;
+	line-height: 25px;
+	letter-spacing: 0.22px;
+}
+
+.combo {
+	position: absolute;
+	text-transform: uppercase;
+	font-style: normal;
+}
+
+.combo.lto .name {
+	font-size: 30px;
+	line-height: 26px;
+}
+
+.combo.lto .pricing {
+	margin-top: 3px;
+}
+
+.combo .name {
+	font-size: 36px;
+	font-weight: 800;
+	line-height: 30px;
+	letter-spacing: 0.72px;
+	font-family: var(--variable-font-condensed-extraBold);
+}
+
+.combo .pricing {
+	line-height: 32px;
+	font-size: 39px;
+	margin-top: 5px;
+}
+
+.combo .pricing .price {
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.combo .pricing .price .small-text {
+	font-size: 0.7em;
+	text-transform: initial;
+}
+
+.combo .pricing .energy {
+	font-weight: 300;
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+.combo .pricing .energy .energy-unit {
+	font-size: 0.6em;
+	margin-left: 1px;
+	text-transform: initial;
+    line-height:1;
+}
+
+.combo .combo-size {
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 18px;
+}
+
+.combo .option.energy-under {
+	align-items: start;
+	flex-direction: column;
+}
+
+.combo .option.energy-under .option-name {
+	line-height: 19px;
+}
+
+.combo .option .option-name {
+	font-size: 22px;
+	font-weight: 800;
+	line-height: 22px;
+	letter-spacing: 0.88px;
+	font-family: var(--variable-font-condensed-extraBold);
+}
+
+.combo .option .option-energy {
+	font-size: 22px;
+	font-weight: 300;
+	line-height: 22px;
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+.combo .option .option-energy .energy-unit {
+	font-size: 0.7em;
+	margin-left: 2px;
+	text-transform: initial;
+    line-height:1;
+}
+
+.extras {
+	position: absolute;
+	z-index: 200;
+	display: flex;
+}
+
+.extras .column {
+	position: relative;
+	font-style: normal;
+	text-transform: uppercase;
+	line-height: 24px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.extras .column .name {
+	font-family: var(--variable-font-condensed-extraBold);
+	font-size: 30px;
+	font-weight: 800;
+	letter-spacing: 0.3px;
+}
+
+.extras .column .size {
+	font-size: 22px;
+	font-weight: 700;
+	letter-spacing: 0.66px;
+}
+
+.extras .column .price {
+	font-size: 30px;
+	font-weight: 700;
+}
+
+.extras .column .price .small-text {
+	font-size: 0.6em;
+	text-transform: lowercase;
+	margin-left: 5px;
+}
+
+.extras .column .energy {
+	font-size: 30px;
+	font-weight: 300;
+	font-family: var(--variable-font-condensed-extraLight);
+	position: relative;
+}
+
+.extras .column .energy .energy-unit {
+	font-size: 0.6em;
+	text-transform: initial;
+	position: absolute;
+	top: 4px;
+    line-height:1;
+}
+
+.extras .column .option {
+	font-size: 22px;
+	font-weight: 700;
+	letter-spacing: 0.66px;
+}
+
+.extras .column .option-energy {
+	font-size: 22px;
+	font-weight: 700;
+	letter-spacing: 0.66px;
+	line-height: 22px;
+	position: relative;
+}
+
+.extras .column .option-energy.energy-float-right .energy-value {
+	float: right;
+}
+
+.extras .column .option-energy .energy-value {
+	margin-left: 5px;
+	font-weight: 300;
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+.extras .column .option-energy .energy-value .energy-unit {
+	font-weight: 300;
+	font-family: var(--variable-font-condensed-extraLight);
+	font-size: 0.6em;
+	text-transform: initial;
+	position: absolute;
+	top: 3px;
+    line-height:1;
+}
+
+.extralight {
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+.font-23 {
+	text-align: center;
+	font-size: 23px;
+	font-style: normal;
+	font-weight: 800;
+	line-height: 21px;
+	letter-spacing: 0.237px;
+}
+
+.font-24 {
+	text-align: center;
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 800;
+	line-height: 21px;
+	letter-spacing: 0.237px;
+}
+
+.font-38 {
+	font-size: 38px;
+}
+
+.font-37 {
+	font-size: 37px;
+}
+
+.feast-product {
+	z-index: 100;
+	position: absolute;
+	font-style: normal;
+}
+
+.feast-product.lto .feast-name {
+	font-size: 30px;
+	line-height: 26px;
+}
+
+.feast-product.lto .pricing {
+	margin-top: 5px;
+}
+
+.feast-product.lto .product-name {
+	line-height: 22px;
+}
+
+.feast-product.lto .side-name {
+	line-height: 22px;
+}
+
+.feast-product .feast-name {
+	font-family: var(--variable-font-condensed-extraBold);
+	font-size: 36px;
+	line-height: 36px;
+	font-weight: 800;
+	text-transform: uppercase;
+}
+
+.feast-product .pricing {
+	font-size: 39px;
+	line-height: 35px;
+	font-weight: 700;
+	z-index: 500;
+	position: relative;
+}
+
+.feast-product .pricing .price {
+	white-space: nowrap;
+}
+
+.feast-product .pricing .energy {
+	font-weight: 300;
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+.feast-product .pricing .energy .energy-unit {
+	font-size: 0.6em;
+	text-transform: initial;
+    line-height:1;
+}
+
+.feast-product .product-name {
+	font-size: 22px;
+	font-weight: 700;
+	line-height: 25px;
+}
+
+.feast-product .side-name {
+	font-family: var(--variable-font-condensed-regular);
+	font-size: 22px;
+	font-weight: 400;
+	line-height: 25px;
+}
+
+.legal-line {
+	position: absolute;
+	z-index: 150;
+	font-family: var(--variable-font-condensed-light);
+	font-style: normal;
+	font-size: 17px;
+	font-weight: 350;
+	line-height: 18px;
+	letter-spacing: 0.51px;
+}
+
+.legal-line.large {
+	font-size: 33px;
+	line-height: 35px;
+	letter-spacing: -1.65px;
+	font-weight: 300;
+}
+
+.legal-line.large .energy-unit {
+	font-size: 21px;
+	line-height: 35px;
+	letter-spacing: 0.21px;
+	font-weight: 300;
+    line-height:1;
+}
+
+.legal-line.small {
+	text-align: justify;
+	font-size: 15px;
+	line-height: 15px;
+	letter-spacing: 0.105px;
+}
+
+.legal-line.very-small {
+	font-size: 12.5px;
+	line-height: 13px;
+	letter-spacing: 0.087px;
+	text-align: justify;
+}
+
+.legal-line.fs14 {
+	font-size: 14px;
+}
+
+.intake-legal-line {
+	position: absolute;
+	z-index: 150;
+	font-family: var(--variable-font-condensed-extraLight);
+	font-style: normal;
+	font-size: 36px;
+	font-weight: 300;
+	line-height: 30px;
+}
+
+.intake-legal-line .energy-unit {
+	font-size: 0.6em;
+    line-height:1;
+}
+
+.intake-legal-line.large {
+	font-size: 50px;
+}
+
+/* PORTRAIT STYLES */
+
+#container.portrait .headline {
+	font-size: 81px;
+}
+
+#container.portrait .headline.secondary {
+	font-size: 50px;
+}
+
+#container.portrait .sub-headline {
+	font-size: 54px;
+	line-height: 45px;
+}
+
+#container.portrait .title {
+	font-size: 36px;
+}
+
+#container.portrait .text {
+	font-style: normal;
+}
+
+#container.portrait .text.lto .name {
+	font-size: 40px;
+	line-height: 32px;
+}
+
+#container.portrait .text.lto .price {
+	font-size: 48px;
+}
+
+#container.portrait .text.lto .energy {
+	font-size: 48px;
+}
+
+#container.portrait .text.terms {
+	font-size: 15px;
+	line-height: 15px;
+}
+
+#container.portrait .text.price {
+	font-size: 46px;
+	font-weight: 700;
+	line-height: 46px;
+}
+
+#container.portrait .text.price.price-badge {
+	line-height: 36px;
+	font-weight: 800;
+}
+
+#container.portrait .text.price.price-badge .dollars {
+	font-size: 108px;
+}
+
+#container.portrait .text.price.price-badge .cents {
+	font-size: 44px;
+}
+
+#container.portrait .text.energy {
+	font-size: 46px;
+	font-style: normal;
+	font-weight: 300;
+	line-height: 46px;
+	font-family: var(--variable-font-condensed-extraLight);
+}
+
+#container.portrait .text.energy .energy-unit {
+	font-size: 0.6em;
+	margin-left: 1px;
+	text-transform: initial;
+    line-height:1;
+}
+
+#container.portrait .add-on-product .add-on-price.center {
+	display: flex;
+	justify-content: center;
+}
+
+#container.portrait .add-on-product .add-on-price-energy.center {
+	display: flex;
+	justify-content: center;
+}
+
+#container.portrait .add-on-product .add-on-price-energy.center > div {
+	padding: 0 3px;
+}
+
+#container.portrait .box-product.lto .box-name {
+	font-size: 56px;
+	line-height: 50px;
+}
+
+#container.portrait .box-product.lto .pricing {
+	line-height: 58px;
+	margin-top: 6px;
+	font-size: 65px;
+}
+
+#container.portrait .box-product.lto .product-name {
+	font-size: 40px;
+	line-height: 40px;
+	letter-spacing: -0.3px;
+}
+
+#container.portrait .box-product.lto .side-name {
+	font-size: 40px;
+	line-height: 40px;
+	letter-spacing: -0.3px;
+}
+
+#container.portrait .box-product .pricing {
+	line-height: 32px;
+	margin-top: 2px;
+}
+
+#container.portrait .box-product .product-name {
+	line-height: 26px;
+	letter-spacing: 0.22px;
+}
+
+#container.portrait .box-product .side-name {
+	line-height: 25px;
+	letter-spacing: 0.22px;
+}
+
+#container.portrait .combo.lto .name {
+	font-size: 56px;
+	line-height: 50px;
+}
+
+#container.portrait .combo.lto .pricing {
+	line-height: 52px;
+	font-size: 65px;
+	margin-top: 7px;
+}
+
+#container.portrait .extras .column {
+	line-height: 24px;
+}
+
+#container.portrait .extras .column.align-bottom {
+	justify-content: flex-end;
+}
+
+#container.portrait .extras .column.align-bottom .size {
+	line-height: 18px;
+}
+
+#container.portrait .extras .column.align-bottom .price,
+#container.portrait .extras .column.align-bottom .energy {
+	line-height: 30px;
+}
+
+#container.portrait .extras .column.price-energy-gap .price,
+#container.portrait .extras .column.price-energy-gap .energy {
+	line-height: 30px;
+}
+
+#container.portrait .extras .column .name {
+	font-size: 36px;
+	line-height: 30px;
+	letter-spacing: 0.36px;
+}
+
+#container.portrait .extras .column .size {
+	font-size: 22px;
+	font-weight: 700;
+	letter-spacing: 0.66px;
+}
+
+#container.portrait .extras .column .price {
+	font-size: 36px;
+}
+
+#container.portrait .extras .column .energy {
+	font-size: 36px;
+}
+
+#container.portrait .extras .column .option {
+	font-size: 22px;
+	font-weight: 700;
+	letter-spacing: 0.66px;
+}
+
+#container.portrait .extras .column .option-energy {
+	font-size: 18px;
+	letter-spacing: 0.54px;
+	line-height: 18px;
+}
+
+#container.portrait .feast-product.lto .feast-name {
+	font-size: 56px;
+	line-height: 50px;
+	margin-bottom: 8px;
+}
+
+#container.portrait .feast-product.lto .pricing {
+	margin-top: 4px;
+	line-height: 65px;
+	font-size: 65px;
+}
+
+#container.portrait .feast-product.lto .product-name {
+	font-size: 39px;
+	line-height: 39px;
+}
+
+#container.portrait .feast-product.lto .side-name {
+	font-size: 39px;
+	line-height: 39px;
+}
+
+#container.portrait .feast-product .feast-name {
+	letter-spacing: 0.36px;
+}
+
+#container.portrait .feast-product .pricing {
+	line-height: 32px;
+	margin-top: 2px;
+}
+
+#container.portrait .feast-product .product-name {
+	line-height: 26px;
+	letter-spacing: 0.22px;
+}
+
+#container.portrait .feast-product .side-name {
+	line-height: 25px;
+	letter-spacing: 0.22px;
+}
+
+#container.portrait .legal-line {
+	font-size: 22px;
+	letter-spacing: 0.11px;
+	line-height: 26px;
+	text-align: justify;
+}
+
+#container.portrait .legal-line.small {
+	font-size: 15px;
+	line-height: 15px;
+	letter-spacing: 0.105px;
+}
+
+#container.portrait .legal-line.very-small {
+	font-size: 12.5px;
+	line-height: 13px;
+	letter-spacing: 0.087px;
+}
+
+#container.portrait .intake-legal-line {
+	position: absolute;
+	z-index: 150;
+	font-family: var(--variable-font-condensed-extraLight);
+	font-style: normal;
+	font-size: 36px;
+	font-weight: 300;
+	line-height: 30px;
+}
+
+/* Debugging - Development */
+
+/* TODO
+  - remove when not in development
+ */
+video {
+	pointer-events: none !important;
+}
+
+.show_codes_debug *::after {
+	/* show a little floating tooltip that displays
+      the elements data-code attribute
+     */
+	content: attr(data-code);
+	position: absolute;
+	top: -55px;
+	left: 50%;
+	transform: translateX(-50%);
+	background: red;
+	color: white;
+	/* no line wrap */
+	white-space: nowrap;
+	padding: 10px 14px;
+	border-radius: 5px;
+	font-size: 24px;
+	z-index: 99999999;
+}
+
+/* flame global css */
+
+.tiny-flame,
+.flame-lg {
+	/*  insert an img with src="../../assets/spicy-icon.png" */
+	background-image: url(../../assets/spicy-icon.png);
+	width: 22px;
+	height: 21px;
+	background-size: contain;
+	background-repeat: no-repeat;
+	display: inline-block;
+	vertical-align: middle;
+	margin-left: 1px;
+}
+
+.flame-lg {
+	width: 31px;
+	height: 30px;
+	margin-top: -10px;
+}
+
+
+/* P12 new look */
+#container.landscape .headline-nl {
+    font-size: 95px;
+    letter-spacing: -1.9px;
+    text-transform: uppercase;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 95px;
+}
+
+#container.landscape .product-name-nl {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+    text-transform: uppercase;
+    letter-spacing:0.4px;
+}
+
+#container.landscape .product-size-nl,
+#container.portrait .product-size-nl {
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 21px;
+    text-transform: uppercase;
+}
+
+#container.landscape .price.text.product-price-nl,
+#container.portrait .price.text.product-price-nl {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+    text-transform: uppercase;
+}
+
+#container.landscape .energy.text.product-energy-nl {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 32px;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+}
+
+#container.landscape .list-name-nl,
+#container.landscape .text.price.list-price-nl {
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 34px;
+    text-transform: uppercase;
+}
+
+#container.landscape .energy.text.product-energy-nl {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 32px;
+    letter-spacing: -1.2px;
+    text-transform: uppercase;
+}
+
+#container.landscape .energy.text.list-energy-nl {
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 34px;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+#container.portrait .headline-nl {
+    font-size: 95px;
+    text-transform: uppercase;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 76px;
+}
+
+#container.portrait .product-name-nl {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px;
+    text-transform: uppercase;
+}
+
+#container.portrait .list-name-nl,
+#container.portrait .text.price.list-price-nl {
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 34px;
+    text-transform: uppercase;
+}
+
+#container.portrait .energy.text.product-energy-nl {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 32px;
+    letter-spacing: -1.2px;
+    text-transform: uppercase;
+}
+
+#container.portrait .energy.text.list-energy-nl {
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 34px;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+}
+
+#container.portrait .group.list,
+#container.landscape .group.list {
+    display: flex;
+    flex-direction: column;
+}
+
+#container.portrait .group.list > *,
+#container.landscape .group.list > * {
+    position: relative;
+}
+
+.nl-title {
+    text-box: "trim-both cap alphabetic";
+}
+
+.text.price.new-price-badge,
+.text.price.new-price-badge-nl {
+    display: flex;
+    line-height: unset;
+}
+
+.text.right-align {
+    text-align: right;
+}
+
+.text.price.new-price-badge .dollars,
+.text.price.new-price-badge-nl .dollars {
+    font-size: 76.035px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+}
+
+.text.price.new-price-badge .cents {
+    font-size: 34.893px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+    margin-top: 13px;
+}
+
+.text.price.new-price-badge-nl .cents {
+    font-size: 34.893px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+    margin-top: 7px;
+}
+
+.portrait .text.price.new-price-badge .dollars {
+    font-size: 85px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+}
+
+.portrait .text.price.new-price-badge .cents {
+    font-size: 39px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+    margin-top: -13px;
+}
+
+.portrait .text.price.new-price-badge-nl .dollars {
+    font-size: 99px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+}
+
+.portrait .text.price.new-price-badge-nl .cents {
+    font-size: 45px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+    margin-top: -22px;
+}
+
+.group.grid {
+    width: fit-content;
+    align-items: baseline;
+}
+
+.group.grid > * {
+    position:relative;
+}
+
+.group.grid.no-wrap > * {
+    white-space: nowrap;
+}
+
+.group.grid.gap-1 {
+    gap:1px;
+}
+
+.group.grid.gap-5 {
+    gap:5px;
+}
+
+.group.grid.gap-10 {
+    gap:10px;
+}
+
+.group.grid.gap-15 {
+    gap:15px;
+}
+
+.group.grid.gap-20 {
+    gap:20px;
+}
+
+.group.grid.cols-2 {
+    grid-template-columns: auto auto;
+}
+
+.group.grid.cols-3 {
+    grid-template-columns: auto auto auto;
+}
+
+.group.grid.cols-4 {
+   grid-template-columns: auto auto auto auto;
+}
+
+.group.grid.cols-5 {
+   grid-template-columns: auto auto auto auto auto;
+}
+
+/* DTM */
+
+#container.dtm.portrait .text.generic.product-name {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 19px;
+    text-transform: uppercase; 
+}
+
+#container.dtm.portrait .text.generic.product-size {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 12px;
+    text-transform: uppercase; 
+}
+
+#container.dtm.portrait .text.generic.line-listing {
+    font-size: 16.5px;
+    font-weight: 500;
+    line-height: 16.5px;
+}
+
+#container.dtm.portrait .text.price {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 19px;
+    text-transform: uppercase; 
+}
+
+#container.dtm.portrait .text.energy {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 19px;
+    text-transform: uppercase;
+    letter-spacing: -0.72px; 
+}
+
+#container.dtm.portrait .text.generic.product-name.lge {
+    font-size: 30px;
+    line-height: 24px;
+}
+
+#container.dtm.portrait .text.generic.product-size.lge {
+    font-size: 30px;
+    line-height: 24px;
+}
+
+#container.dtm.portrait .text.price.lge {
+    font-size: 30px;
+    line-height: 20px;
+}
+
+#container.dtm.portrait .text.energy.lge {
+    font-size: 30px;
+    line-height: 20px;
+    letter-spacing: -1.5px; 
+}
+
+#container.dtm.portrait .text.price.new-price-badge .dollars {
+    font-size: 57px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+}
+
+#container.dtm.portrait .text.price.new-price-badge .cents {
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: unset;
+    margin-top: -10px;
+}
+
+/* ======= LTO ========== */
+
+#container.lto .text.bolder {
+    font-weight: 900 !important;
+}
+
+/* DTM */
+
+#container.lto.dtm .text.generic.product-name {
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 25px;
+    text-transform: uppercase; 
+}
+
+#container.lto.dtm .text.generic.product-size {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px;
+    text-transform: uppercase; 
+}
+
+#container.lto.dtm .text.generic.product-listing {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+#container.lto.dtm .text.price {
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 25px;
+    text-transform: uppercase; 
+}
+
+#container.lto.dtm .text.energy {
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 25px;
+    text-transform: uppercase;
+    letter-spacing: -0.5px; 
+}
+
+/* 3PL/4PL */
+
+#container.lto.pl3 .text.generic.product-name,
+#container.lto.pl4 .text.generic.product-name {
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 25px;
+    text-transform: uppercase; 
+}
+
+#container.lto.pl3 .text.generic.product-size,
+#container.lto.pl4 .text.generic.product-size {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 18px;
+    text-transform: uppercase; 
+}
+
+#container.lto.pl3 .text.generic.product-listing,
+#container.lto.pl4 .text.generic.product-listing {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px;
+}
+
+#container.lto.pl3 .text.price,
+#container.lto.pl4 .text.price {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 40px;
+    text-transform: uppercase; 
+}
+
+#container.lto.pl3 .text.energy,
+#container.lto.pl4 .text.energy {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 40px;
+    text-transform: uppercase;
+    letter-spacing: -1px; 
+}
+
+/* 5PP */
+
+#container.lto.pp5 .text.generic.product-name {
+    font-size: 55px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 43px;
+    text-transform: uppercase; 
+}
+
+#container.lto.pp5 .text.generic.product-size {
+    font-size: 45px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 45px;
+    text-transform: uppercase; 
+}
+
+#container.lto.pp5 .text.generic.product-listing {
+    font-size: 35px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 35px;
+}
+
+#container.lto.pp5 .text.price {
+    font-size: 65px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 65px;
+    text-transform: uppercase; 
+}
+
+#container.lto.pp5 .text.energy {
+    font-size: 65px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 65px;
+    text-transform: uppercase;
+    letter-spacing: -1px; 
+}
+
+/* ========= NEW FONT ========== */
+
+
+#container.pl3 .text.generic.nf-headline,
+#container.pl4 .text.generic.nf-headline,
+#container.pp5 .text.generic.nf-headline {
+    font-size: 90px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100px;
+}
+
+#container.pl3 .text.generic.nf-product-name,
+#container.pl4 .text.generic.nf-product-name,
+#container.pp5 .text.generic.nf-product-name,
+#container.pl3 .text.price.nf-product-price,
+#container.pl4 .text.price.nf-product-price,
+#container.pp5 .text.price.nf-product-price {
+    font-size: 40px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.nf-product-light,
+#container.pl4 .text.generic.nf-product-name-light,
+#container.pp5 .text.generic.nf-product-name-light,
+#container.pl3 .text.energy.nf-product-energy,
+#container.pl4 .text.energy.nf-product-energy,
+#container.pp5 .text.energy.nf-product-energy {
+    font-size: 40px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.nf-product-name-sm,
+#container.pl4 .text.generic.nf-product-name-sm,
+#container.pl3 .text.price.nf-product-price-sm,
+#container.pl4 .text.price.nf-product-price-sm {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.nf-product-name-md,
+#container.pp5 .text.price.nf-product-price-md {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.nf-product-name-sm,
+#container.pp5 .text.price.nf-product-price-sm {
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.nf-product-name-sm-light,
+#container.pl4 .text.generic.nf-product-name-sm-light,
+#container.pl3 .text.energy.nf-product-energy-sm,
+#container.pl4 .text.energy.nf-product-energy-sm {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.nf-product-name-md-light,
+#container.pp5 .text.energy.nf-product-energy-md {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pp5 .text.generic.nf-product-name-sm-light,
+#container.pp5 .text.energy.nf-product-energy-sm {
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pl3 .text.generic.nf-product-option-sm,
+#container.pl4 .text.generic.nf-product-option-sm {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 67%;
+}
+
+#container.pp5 .text.generic.nf-product-option-sm  {
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.pl3 .text.generic.nf-product-listing,
+#container.pl4 .text.generic.nf-product-listing,
+#container.pp5 .text.generic.nf-product-listing {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 120%;
+}
+
+#container.pl3 .text.generic.nf-callout,
+#container.pl4 .text.generic.nf-callout {
+    font-size: 19px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 26px;
+    width: 160px;
+    text-align: center;
+}
+
+#container.pp5 .text.generic.nf-callout {
+    font-size: 19px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 26px;
+    width: 179px;
+    text-align: center;
+}
+
+#container.pl3 .text.price.nf-price-badge,
+#container.pl4 .text.price.nf-price-badge  {
+    display: flex;
+    line-height: unset;
+    justify-content: center;
+    width: 160px;
+}
+
+#container.pp5 .text.price.nf-price-badge  {
+    display: flex;
+    line-height: unset;
+    justify-content: center;
+    width: 179px;
+}
+
+#container.pl3 .text.price.nf-price-badge .dollars,
+#container.pl4 .text.price.nf-price-badge .dollars,
+#container.pp5 .text.price.nf-price-badge .dollars {
+    font-size: 55px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pl3 .text.price.nf-price-badge .cents,
+#container.pl4 .text.price.nf-price-badge .cents,
+#container.pp5 .text.price.nf-price-badge .cents {
+    font-size: 30px;
+    margin-top: 5px;
+    line-height: 100%;
+    margin-left: 2px;
+}
+
+/* DTM KF Font */
+
+#container.dtm .text.generic.nf-product-name,
+#container.dtm .text.price.nf-product-price {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.dtm .text.generic.nf-product-light,
+#container.dtm .text.energy.nf-product-energy {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+
+#container.dtm .text.generic.nf-product-name-sm,
+#container.dtm .text.price.nf-product-price-sm {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+
+#container.dtm .text.generic.nf-product-name-sm-light,
+#container.dtm .text.energy.nf-product-energy-sm {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.dtm .text.generic.nf-product-option-sm  {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.dtm .text.generic.nf-product-listing {
+    font-size: 16.5px;
+    font-weight: 400;
+    line-height: 120%;
+}
+
+
+#container.dtm .text.generic.nf-callout {
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 16px;
+    width: 120px;
+    text-align: center;
+}
+
+#container.dtm .text.price.nf-price-badge  {
+    display: flex;
+    line-height: unset;
+    justify-content: center;
+    width: 120px;
+}
+
+#container.dtm .text.price.nf-price-badge .dollars {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+
+#container.dtm .text.price.nf-price-badge .cents {
+    font-size: 20px;
+    margin-top: 5px;
+    line-height: 100%;
+    margin-left: 2px;
+}
+
+
+/* All screen types */
+
+#container .text span.super {
+    position: relative;
+    top: -0.3em;
+    font-size: 60%;
+    vertical-align: bottom;
+}
+
+#container .text.energy.nf-product-energy .energy-unit,
+#container .text.energy.nf-product-energy-sm .energy-unit {
+    font-size: 0.75em;
+    line-height:1;
+}
+
+/* LTO KF Font */
+
+#container.pl3.lto .text.generic.nf-product-name,
+#container.pl4.lto .text.generic.nf-product-name,
+#container.pl3.lto .text.price.nf-product-price,
+#container.pl4.lto .text.price.nf-product-price {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.pl3.lto .text.generic.nf-product-light,
+#container.pl4.lto .text.generic.nf-product-name-light,
+#container.pl3.lto .text.energy.nf-product-energy,
+#container.pl4.lto .text.energy.nf-product-energy {
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 100%;
+}
+
+#container.pl3.lto .text.generic.nf-product-listing,
+#container.pl4.lto .text.generic.nf-product-listing {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.pp5.lto .text.generic.nf-product-name,
+#container.pp5.lto .text.price.nf-product-price {
+    font-size: 52px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pp5.lto .text.generic.nf-product-name-sm,
+#container.pp5.lto .text.generic.nf-product-name-sm-light {
+    font-size: 42px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pp5.lto .text.price.nf-product-price-sm {
+    font-size: 42px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 90%;
+}
+
+#container.pp5.lto .text.generic.nf-product-name-light,
+#container.pp5.lto .text.energy.nf-product-energy {
+    font-size: 52px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 90%;
+}
+
+#container.pp5.lto .text.energy.nf-product-energy-sm {
+    font-size: 42px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 100%;  
+}
+
+#container.pp5.lto .text.generic.nf-product-listing,
+#container.pp5.lto .text.generic.nf-product-listing {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.pp5.lto .text.generic.nf-product-option,
+#container.pp5.lto .text.generic.nf-product-option-sm {
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 90%;
+}
+
+#container.dtm.lto .text.generic.nf-product-name,
+#container.dtm.lto .text.price.nf-product-price {
+    font-size: 27.5px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.dtm.lto .text.generic.nf-product-name-sm {
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.dtm.lto .text.price.nf-product-price-sm {
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+#container.dtm.lto .text.generic.nf-product-name-light,
+#container.dtm.lto .text.energy.nf-product-energy {
+    font-size: 27.5px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 100%;
+}
+
+#container.dtm.lto .text.energy.nf-product-energy-sm {
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 300;
+    line-height: 100%;  
+}
+
+#container.dtm.lto .text.generic.nf-product-listing,
+#container.dtm.lto .text.generic.nf-product-listing {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+#container.dtm.lto .text.generic.nf-product-option {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 100%;
+}

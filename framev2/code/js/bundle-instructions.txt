@@ -1,0 +1,8 @@
+Install nvm, node, npm, pnpm
+
+then run npm install -g esbuild
+
+Using esbuild to build the framework
+
+from the js folder run : esbuild ./core/startUp.js --bundle --minify --outfile=bundle.js
+

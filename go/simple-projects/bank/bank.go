@@ -12,7 +12,7 @@ func writeBalance(balance float64) {
 }
 
 func readBalance() float64 {
-	// _ is assigned the errror value but not used. this stops the compiler from throwing a "variable not used" error
+	// _ is assigned the error value but not used. this stops the compiler from throwing a "variable not used" error
 	data, _ := os.ReadFile("balance.txt")
 	// convert []byte to string
 	balanceText := string(data)

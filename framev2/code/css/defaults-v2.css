@@ -1,0 +1,339 @@
+/*
+    condensed still in use with Kwench
+*/
+
+@font-face {
+    font-family: 'National 2 Condensed-extrabold';
+    src: url('../assets/fonts/national-2-condensed-extrabold.woff2') format('woff');
+}
+
+@font-face {
+    font-family: 'National 2 Condensed-bold';
+    src: url('../assets/fonts/national-2-condensed-bold.woff2') format('woff');
+}
+
+@font-face {
+    font-family: 'National 2 Condensed-regular';
+    src: url('../assets/fonts/national-2-condensed-regular.woff2') format('woff');
+}
+
+@font-face {
+    font-family: 'National 2 Condensed-extraLight';
+    src: url('../assets/fonts/national-2-condensed-extralight.woff2') format('woff');
+}
+
+@font-face {
+    font-family: 'National 2 Condensed-Light';
+    src: url('../assets/fonts/national-2-condensed-light.woff2') format('woff');
+}
+
+@font-face {
+    font-family: 'Kentucky Fried Serif-HeavyItalic';
+    src: url('../assets/fonts/KentuckyFriedSerif-HeavyItalic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Kentucky Fried Serif-LightItalic';
+    src: url('../assets/fonts/KentuckyFriedSerif-LightItalic.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Kentucky Fried Sans-Regular';
+    src: url('../assets/fonts/KentuckyFriedSans-Regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Kentucky Fried Sans-Light';
+    src: url('../assets/fonts/KentuckyFriedSans-Light.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'KentuckyFriedSerif-Italic';
+    src: url('../assets/fonts/KentuckyFriedSerif-Italic.woff2') format('woff2');
+}
+
+
+
+:root {
+    --variable-red: rgba(245, 0, 43, 1);
+    --variable-font-condensed-extraBold: 'National 2 Condensed-extrabold';
+    --variable-font-condensed-bold: 'National 2 Condensed-bold';
+    --variable-font-condensed-regular: 'National 2 Condensed-regular';
+    --variable-font-condensed-light: 'National 2 Condensed-Light';
+    --variable-font-condensed-extraLight: 'National 2 Condensed-extraLight';
+    --variable-font-kf-heavy-italic: 'Kentucky Fried Serif-HeavyItalic';
+    --variable-font-kf-light-italic: 'Kentucky Fried Serif-LightItalic';
+    --variable-font-kf-regular: 'Kentucky Fried Sans-Regular';
+    --variable-font-kf-light: 'Kentucky Fried Sans-Light';
+    --variable-font-kf-italic: 'KentuckyFriedSerif-Italic';
+}
+
+/* COMMON STYLES */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    -webkit-font-smoothing: antialiased;
+    font-family: var(--variable-font-condensed-bold);
+    background-color: #fff;
+    overflow: hidden;
+    /* affects iframes */
+}
+
+#container {
+    color: #000;
+    position: relative;
+}
+
+#container.ln {
+    color: white;
+    background-color: black;
+}
+
+.landscape {
+    width: 1920px;
+    height: 1080px;
+}
+
+.portrait {
+    width: 1080px;
+    height: 1920px;
+}
+
+#container.ln .background {
+    background-color: #000;
+}
+
+.red {
+    color: var(--variable-red);
+}
+
+.green {
+    color: #bfe036 !important;
+}
+
+.yellow {
+    color: #ff9b17 !important;
+}
+
+.white {
+    color: #fff !important;
+}
+
+.black {
+    color: #000 !important;
+}
+
+.background {
+    z-index: 1 !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.foreground {
+    z-index: 1000 !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.media-wrapper {
+    position: absolute;
+    z-index: 50;
+}
+
+.media-wrapper .img {
+    display: block;
+}
+
+.media-wrapper.custom-width img {
+    width: 100%;
+}
+
+.media-wrapper.fit-width img,
+.media-wrapper.fit-width video {
+    width: 100%;
+}
+
+.section {
+    z-index: 100;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.group {
+    z-index: 100;
+    position: absolute;
+}
+
+.iframe {
+    position: absolute;
+    border: none;
+    backface-visibility: hidden;
+    background: transparent;
+}
+
+.grid-section {
+    z-index: 100;
+    position: absolute;
+    display: grid;
+}
+
+.badge {
+    border-radius: 50%;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.badge.flip {
+    animation: flip 10s ease-in-out infinite;
+    perspective: 1000px;
+    transform-style: preserve-3d;
+}
+
+.badge.flip .front,
+.badge.flip .back {
+    position: absolute;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backface-visibility: hidden;
+}
+
+.badge.flip .back {
+    transform: rotateY(180deg);
+}
+
+.badge img {
+    width: 100%;
+}
+
+.text {
+    position: absolute;
+    z-index: 55;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
+    line-height: 100%;
+}
+
+.invisible {
+    visibility: hidden !important;
+}
+
+.hidden {
+    display: none;
+}
+
+.lowercase {
+    text-transform: lowercase !important;
+}
+
+.uppercase {
+    text-transform: uppercase !important;
+}
+
+.initial {
+    text-transform: initial !important;
+}
+
+.condensed-extra-bold {
+    font-family: var(--variable-font-condensed-extraBold) !important;
+}
+
+.condensed-bold {
+    font-family: var(--variable-font-condensed-bold) !important;
+}
+
+.condensed-regular {
+    font-family: var(--variable-font-condensed-regular) !important;
+}
+
+.condensed-light {
+    font-family: var(--variable-font-condensed-light) !important;
+}
+
+.condensed-extra-light {
+    font-family: var(--variable-font-condensed-extraLight) !important;
+}
+
+.kc-heavy-italic {
+    font-family: var(--variable-font-kf-heavy-italic) !important;
+}
+
+.kc-light-italic {
+    font-family: var(--variable-font-kf-light-italic) !important;
+}
+
+.kc-regular {
+    font-family: var(--variable-font-kf-regular) !important;
+}
+
+.kc-light {
+    font-family: var(--variable-font-kf-light) !important;
+}
+
+.kc-italic {
+    font-family: var(--variable-font-kf-italic) !important;
+}
+
+
+.bg-green {
+    background-color: #BFE036;
+}
+
+.bg-red {
+    background-color: #F5002B;
+}
+
+.bg-black {
+    background-color: #000;
+}
+
+.bg-white {
+    background-color: #fff;
+}
+
+.guidelines {
+    z-index: 999999;
+    position: absolute;
+    opacity: 0.5;
+}
+
+.guidelines img {
+    width: 100%;
+}
+
+/* Animations that do not require sync */
+
+@keyframes pulse {
+    45% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    55% {
+        transform: scale(1);
+    }
+}
+
+.pulse {
+    animation: pulse 10s ease-in-out infinite;
+}
+
+/* support for older versions of chromium */
+
+@supports not (text-box-trim: trim-both) {
+    .text {
+        margin-top: -0.16em;
+        margin-bottom: -0.18em;
+    }
+}
